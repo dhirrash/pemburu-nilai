@@ -19,13 +19,13 @@ public final class DatabaseUtil {
         return DriverManager.getConnection(URL, USERNAME, PASSWORD);
     }
 
-    /** Pekerjaan yang dijalankan di dalam satu transaksi database. */
+    /* Pekerjaan yang dijalankan di dalam satu transaksi database. */
     @FunctionalInterface
     public interface TxWork<T> {
         T run(Connection conn) throws SQLException;
     }
 
-    /**
+    /*
      * Menjalankan work dalam satu transaksi.
      * Sukses -> commit. Exception apa pun -> rollback lalu exception dilempar ulang.
      */

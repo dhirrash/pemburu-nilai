@@ -23,7 +23,7 @@ public class Session {
         return currentUser != null;
     }
 
-    /** Id user yang sedang login. Melempar BusinessException jika belum login. */
+    /* Id user yang sedang login. Melempar BusinessException jika belum login. */
     public static int requireUserId() {
         if (currentUser == null) {
             throw new BusinessException("Anda belum login. Silakan login ulang.");

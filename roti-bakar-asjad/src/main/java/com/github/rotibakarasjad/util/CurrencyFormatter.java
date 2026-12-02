@@ -20,7 +20,7 @@ public final class CurrencyFormatter {
         return "Rp " + nf.format(amount.setScale(0, RoundingMode.HALF_UP));
     }
 
-    /**
+    /*
      * Mengubah teks input kasir menjadi BigDecimal.
      * Menerima: "15000", "15.000", "Rp 15.000".
      * Menolak: "1.5", "abc", kosong.

@@ -24,7 +24,7 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Objects;
 
-/**
+/*
  * Semua aturan transaksi. View hanya memanggil class ini.
  * Semua kesalahan aturan bisnis dilempar sebagai BusinessException (pesan siap tampil).
  * Error database juga dibungkus BusinessException("Terjadi kesalahan database...").
@@ -36,7 +36,7 @@ public class OrderService {
     private final ProductRepository productRepo = new ProductRepository();
     private final StockMovementRepository movementRepo = new StockMovementRepository();
 
-    /** Pesanan OPEN milik kasir; dibuat baru jika belum ada. */
+    /* Pesanan OPEN milik kasir; dibuat baru jika belum ada. */
     public Order getOrCreateOpenOrder(int userId) {
         return run(conn -> {
             var existing = orderRepo.findOpenOrderByUser(conn, userId);
@@ -62,7 +62,7 @@ public class OrderService {
         return run(conn -> itemRepo.findRowsByOrder(conn, orderId));
     }
 
-    /** Tambah produk ke pesanan. Jika produk sudah ada, kuantitas ditambah. */
+    /* Tambah produk ke pesanan. Jika produk sudah ada, kuantitas ditambah. */
     public void addItem(int orderId, int productId, int quantity) {
         if (quantity <= 0) {
             throw new BusinessException("Kuantitas harus lebih dari 0.");
@@ -95,7 +95,7 @@ public class OrderService {
         });
     }
 
-    /** Ubah kuantitas item. Untuk menghapus gunakan removeItem. */
+    /* Ubah kuantitas item. Untuk menghapus gunakan removeItem. */
     public void updateItemQuantity(int orderItemId, int newQuantity) {
         if (newQuantity <= 0) {
             throw new BusinessException("Kuantitas harus lebih dari 0. Untuk menghapus, gunakan hapus item.");

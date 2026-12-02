@@ -37,7 +37,7 @@ public class CategoryRepository {
         }
     }
 
-    /**
+    /*
      * Menyimpan kategori baru dan mengembalikan id yang dibuat database.
      * Nama yang sudah ada akan melempar SQLException (UNIQUE).
      */
@@ -69,7 +69,7 @@ public class CategoryRepository {
         }
     }
 
-    /** Gagal (SQLException) jika kategori masih dipakai produk (FK RESTRICT). */
+    /* Gagal (SQLException) jika kategori masih dipakai produk (FK RESTRICT). */
     public void delete(int id) throws SQLException {
         String sql = "DELETE FROM categories WHERE id = ?";
         try (Connection conn = DatabaseUtil.getConnection();
