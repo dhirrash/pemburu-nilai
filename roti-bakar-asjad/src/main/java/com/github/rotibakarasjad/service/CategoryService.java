@@ -7,14 +7,14 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
+/*
  * Aturan bisnis kategori produk.
  */
 public class CategoryService {
 
     private static final int MAX_NAME = 100;
 
-    /** Kategori beserta jumlah produk yang memakainya (untuk tabel admin). */
+    /* Kategori beserta jumlah produk yang memakainya (untuk tabel admin). */
     public record CategoryUsage(int id, String name, int productCount) {
     }
 

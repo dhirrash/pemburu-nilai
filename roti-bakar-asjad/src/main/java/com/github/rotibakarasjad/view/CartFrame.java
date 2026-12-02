@@ -314,13 +314,13 @@ public class CartFrame extends JFrame {
         dispose();
     }//GEN-LAST:event_backBtnActionPerformed
 
-    private void paymentMethodComboActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_paymentMethodComboActionPerformed
-        // metode pembayaran dibaca saat tombol Bayar ditekan
-    }//GEN-LAST:event_paymentMethodComboActionPerformed
-
     private void paidAmountFieldActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_paidAmountFieldActionPerformed
         pay();
     }//GEN-LAST:event_paidAmountFieldActionPerformed
+
+    private void paymentMethodComboActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_paymentMethodComboActionPerformed
+        // metode pembayaran dibaca saat tombol Bayar ditekan
+    }//GEN-LAST:event_paymentMethodComboActionPerformed
 
     
     // Variables declaration - do not modify//GEN-BEGIN:variables

@@ -21,7 +21,8 @@ import javax.swing.table.DefaultTableModel;
  *
  * @author NADHIR
  */   
-/**
+
+/*
  * Katalog produk kasir. Data produk dan pesanan diambil lewat service.
  */
 public class MainFrame extends JFrame {
@@ -49,7 +50,7 @@ public class MainFrame extends JFrame {
         });
         productTable.setSelectionMode(ListSelectionModel.SINGLE_SELECTION);
         categoryFilter.setModel(new DefaultComboBoxModel<>(
-                new String[]{"Semua", "Roti Bakar", "Minuman", "Snack"}));
+                new String[]{"Semua", "Roti Bakar Asin", "Roti Bakar Manis", "Topping Premium"}));
     }
 
     private void initEvents() {
@@ -79,7 +80,7 @@ public class MainFrame extends JFrame {
         dispose();
     }
 
-    /** Memuat produk aktif di background supaya jendela tidak macet. */
+    /* Memuat produk aktif di background supaya jendela tidak macet. */
     private void loadProducts() {
         setTitle("Roti Bakar Asjad - Memuat produk...");
 
@@ -107,7 +108,7 @@ public class MainFrame extends JFrame {
         }.execute();
     }
 
-    /** Mengisi tabel sesuai kategori yang dipilih. */
+    /* Mengisi tabel sesuai kategori yang dipilih. */
     private void applyFilter() {
         String selected = String.valueOf(categoryFilter.getSelectedItem());
         DefaultTableModel model = (DefaultTableModel) productTable.getModel();
@@ -126,7 +127,7 @@ public class MainFrame extends JFrame {
         }
     }
 
-    /** Memasukkan produk terpilih ke pesanan OPEN kasir yang login. */
+    /* Memasukkan produk terpilih ke pesanan OPEN kasir yang login. */
     private void addToCart() {
         int row = productTable.getSelectedRow();
         if (row < 0) {
@@ -169,9 +170,7 @@ public class MainFrame extends JFrame {
         });
     }
 
-    // [blok initComponents() dari Form Editor, JANGAN diubah]
 
-    // [deklarasi komponen // Variables declaration, JANGAN diubah]
 
     
     /**

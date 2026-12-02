@@ -26,7 +26,7 @@ final class Dialogs {
                 JOptionPane.YES_NO_OPTION, JOptionPane.WARNING_MESSAGE) == JOptionPane.YES_OPTION;
     }
 
-    /** Menampilkan pesan yang sesuai untuk setiap jenis error. */
+    /* Menampilkan pesan yang sesuai untuk setiap jenis error. */
     static void handle(Component parent, Exception ex) {
         if (ex instanceof BusinessException || ex instanceof IllegalArgumentException) {
             error(parent, ex.getMessage());

@@ -18,7 +18,7 @@ import javax.swing.JTable;
 import javax.swing.ListSelectionModel;
 import javax.swing.table.DefaultTableModel;
 
-/**
+/*
  * Riwayat pesanan yang sudah dibayar. Filter tanggal, dan klik dua kali baris untuk melihat item.
  */
 public class OrderHistoryFrame extends JFrame {
@@ -124,7 +124,7 @@ public class OrderHistoryFrame extends JFrame {
         }
     }
 
-    /** Dialog berisi item pesanan dari baris riwayat yang dipilih (snapshot harga saat dipesan). */
+    /* Dialog berisi item pesanan dari baris riwayat yang dipilih (snapshot harga saat dipesan). */
     private void tampilkanDetail() {
         int viewRow = historyTable.getSelectedRow();
         if (viewRow < 0) {
